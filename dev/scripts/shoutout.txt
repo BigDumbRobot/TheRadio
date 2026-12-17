@@ -1,0 +1,54 @@
+# Last Hope Radio: shout-outs. Rolled at every break (CFG.shoutP in SRS_Scheduler.lua), for Milo and for Hal.
+# Every clip says "shout out to lilBubby". Clips tagged days=1-2 are Milo's intern days; untagged Milo clips air from day 3.
+
+@shoutout_intern_01
+#: category=shoutout days=1-2
+Um, shout out to lilBubby.
+I've never done a shout out before. I think that was one.
+
+@shoutout_intern_02
+#: category=shoutout days=1-2
+There's a note here. It says, shout out to lilBubby.
+So. That's done. I did the note.
+
+@shoutout_01
+#: category=shoutout
+Shout out to lilBubby.
+
+@shoutout_02
+#: category=shoutout
+Quick one before we go on. Shout out to lilBubby.
+You know what you did.
+
+@shoutout_03
+#: category=shoutout
+Shout out to lilBubby, wherever you are tonight.
+The cat says hi too. Well, he blinked.
+
+@shoutout_04
+#: category=shoutout
+Hey, shout out to lilBubby.
+That's it. That's the whole announcement.
+
+@shoutout_05
+#: category=shoutout
+I promised myself I'd say this on the air.
+Shout out to lilBubby. Okay. I feel better.
+
+@shoutout_06
+#: category=shoutout
+Big Doug is running smooth, and I'm in a good mood.
+So, shout out to lilBubby.
+
+@hal_shoutout_01
+#: category=shoutout voice=hal
+And a big shout out to lilBubby this fine day.
+
+@hal_shoutout_02
+#: category=shoutout voice=hal
+Before I forget, folks, shout out to lilBubby.
+Good people. Always have been.
+
+@hal_shoutout_03
+#: category=shoutout voice=hal
+Shout out to lilBubby. Thanks for listening, friend.

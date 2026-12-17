@@ -1,0 +1,425 @@
+# The Knox story on Last Hope Radio. Every fact about other stations and papers comes from the game's own broadcasts and
+# newspapers. category=knox airs ahead of ordinary talk: dated clips inside their days= window (day 1 is July 10),
+# arc steps in order, at most one a day.
+
+# ---- Hal, July 9
+@knox_hal_01
+#: category=knox voice=hal after=handoff_hal1_02 once=yes
+A word about the telephones, because I know you're sore about it.
+The long distance lines have been out better than a week now.
+Knox Telecommunications says they're working around the clock.
+Here in Irvington, the old exchange still rings across town on a good hour.
+So if you do get through to us, congratulations.
+You haven't won anything, but I'll be glad to hear you.
+
+@knox_hal_02
+#: category=knox voice=hal after=handoff_hal1_04 once=yes
+General John McGrew made a statement this morning, out at the line.
+I'll read you the middle of it.
+"It is flu-like. It leads to panic. It leads to confusion."
+Then he says there is no evidence of fatalities.
+Then he says warning shots have been fired.
+I'll just set those two sentences side by side, friends, and leave them there.
+
+@knox_hal_03
+#: category=knox voice=hal after=handoff_hal1_06 once=yes
+Several of you have asked about the smell. I smell it too.
+A schoolteacher in the Knox Knews thinks it's algae, off the river.
+Somebody else told me it's the cattle auction.
+The cattle auction would like me to say it is not the cattle auction.
+
+@knox_hal_04
+#: category=knox voice=hal after=handoff_hal1_09 once=yes
+The President spoke this evening. He says you are in safe hands.
+I got that from Jackie Jaye, over at Kentucky Radio.
+She's camped out at the wire, with the soldiers on one side and the families on the other.
+Jackie sat in this very chair one summer, years back. Never took a day off.
+Jackie, if you can hear me, go get some sleep.
+
+# ---- Milo, day by day
+@knox_news_01
+#: category=knox days=1-2 once=yes
+There's a little television in the break room.
+It's all one story. They're calling it the Knox Event.
+There's a general. He says it's contained.
+He has, um, very good posture.
+I don't know why that made me feel worse.
+
+@knox_news_02
+#: category=knox days=1-2 tod=evening,night once=yes
+The phone company said sorry, on the news.
+They said the lines went down days before any of this. Before.
+Um. That's the word they used.
+I wrote it on a sticky note. Just the one word.
+I don't know where to stick it.
+
+@knox_news_03
+#: category=knox days=3-5 once=yes
+They stopped the airplanes, on Sunday.
+Some world health office did it. The President is mad about it.
+I went and looked up. There's, um, nothing up there.
+I never noticed airplanes before. I notice them now.
+
+@knox_carts_01
+#: category=knox days=3-6 once=yes
+I found the commercials.
+There's a whole rack of them, on tape carts, behind the door.
+They're all Hal. Every one. Tires, hamburgers, cattle, the governor.
+I played one to check the level, and he was just in the room.
+He was so happy about a scrapyard.
+I'm going to play them now and then. It's not for the sponsors.
+
+@knox_news_04
+#: category=knox days=3-4 once=yes
+They moved the fence. I heard it on Kentucky Radio.
+The zone got wider. Not smaller. Wider.
+They said people were moved back peacefully and calmly.
+When somebody tells you how calm a thing was, I start counting exits.
+We have two, by the way. And one of them is the roof.
+
+@knox_news_05
+#: category=knox days=4-5 once=yes
+There's a photograph going around. It's from West Point.
+Every channel has it. I saw it for about two seconds.
+I'm not going to describe it to you.
+I'm just going to say, the general told us flu.
+I've had the flu. That's not the flu.
+Eat something today, okay? I'm going to try to.
+
+@knox_news_06
+#: category=knox days=5-6 once=yes
+The general was on every station at once. Same tape, all down the dial.
+He says America is safe. He says it has always been contained.
+He says some of the sick folks may do things that are un-American.
+There's a cat out back who has never once stood for the anthem. So I'm keeping an eye on him.
+Hal used to read a statement like that twice.
+Once for us. And once for himself, with the microphone off.
+
+@knox_news_07
+#: category=knox days=6-7 once=yes
+The line broke on Wednesday.
+The wire south of Louisville, the trucks, the soldiers, all of it.
+They came through by the hundreds.
+I was listening to Kentucky Radio when it happened.
+There were two reporters, Jackie and Frank. And then there was one.
+I turned it down. Then I turned it back up.
+Somebody should hear it.
+
+@knox_news_08
+#: category=knox days=7-8 once=yes
+They're saying people are getting sick without a bite now. Just from the air.
+So I did some arithmetic.
+I've had that back window cracked all week.
+And I feel fine. Tired, hungry, fine.
+If you're hearing this, and you feel fine too, then I think we're what's left over.
+I don't know why us. I'm not going to make up a reason.
+
+@knox_news_09
+#: category=knox days=8-10 once=yes
+Jackie Jaye signed off on Friday, around six in the evening.
+She'd been alone out there for two days, with the equipment and a cough.
+Near the end she told people, go listen to someone else.
+An hour later I was sitting here, starting the Milo Minute. I was nervous about my jokes.
+I didn't know yet.
+There's a picture of her in our hallway, from the summer she worked here.
+Hal wrote on the back. It says, never took a day off.
+Keep safe, Jackie. We'll take it from here.
+
+@knox_news_10
+#: category=knox days=8-11 once=yes
+They closed the bridges at Louisville. And then they blew one up.
+A woman on the talk station was watching it from her street.
+That was the way out. For everybody south of the river.
+I used to cross it for record shopping, and complain about the traffic.
+So we live here now. Let's be good at it.
+
+@knox_news_11
+#: category=knox days=9-12 once=yes
+Knox Talk Radio went off the air on Saturday.
+They said they wanted to be with their families. They thanked everybody for calling in.
+And then, maybe we can do it again some day.
+They had the strangest callers in Kentucky.
+A lady blamed the hamburgers. Somebody else blamed the sky.
+I'd give anything tonight to hear somebody be wrong about hamburgers.
+
+@knox_news_12
+#: category=knox days=9-14 once=yes
+The last thing the big networks agreed on was that it got out.
+England, they said. And somewhere in Africa.
+But they'd already stopped the airplanes. I remember. I looked up.
+So how does it get to England?
+One ham says it was always there. Another ham says it wasn't, and not to trust the first ham.
+I don't get to find out. That's the part that itches.
+
+@knox_news_13
+#: category=knox days=12-24 once=yes
+Somebody left a newspaper in the coffee can. The Kentucky Herald, Friday the sixteenth.
+It's the last one. They say so, right there on the page. Half of them had fevers.
+They could have printed anything.
+They printed, help your neighbors. Share your food.
+And there's a line about a single candle, and the dark.
+I read it, and I looked at the sticky note on my board, with our name on it.
+I thought I made that idea up.
+Turns out it was going around.
+
+# ---- Jackie's frequency
+@knox_jonas_01
+#: category=knox arc=jonas step=1 days=10- once=yes
+Somebody's talking on Jackie's old frequency.
+His name is Jonas Underwood. He got out of Louisville with a few people, and they found her camp.
+He says they found her, too. He says she's at peace now.
+Then he said, do not go to Louisville.
+He said it about four times.
+I believe him.
+
+@knox_jonas_02
+#: category=knox arc=jonas step=2 days=11- once=yes
+Jonas read a sheet of paper on the air. The soldiers were handing it out.
+It says if you didn't catch it by now, you won't. Not until a bite, anyway.
+It says, you have not been forgotten. We will come for you.
+He read it really well.
+Then somebody yelled his name, and that was the last of it.
+Jonas Underwood.
+I'm saying it out loud, so that one part of that paper is true.
+
+# ---- The Knox Knews, printed in Irvington
+@knox_papers_01
+#: category=knox arc=papers step=1 days=9- once=yes
+The Knox Knews was printed right here in Irvington, and we've got a stack of them by the door.
+So I'm reading the week before. I want to see if we could have known.
+Number nine hundred and six. July second. The phones are out.
+An expert says there are wires down all over, or disconnected.
+He says it's lightning. Or vandals. Or saboteurs.
+I keep going back to that third one.
+
+@knox_papers_02
+#: category=knox arc=papers step=2 days=13- once=yes
+Number nine hundred and seven. July third.
+The front page is crooked politicians. Under that, the phones are still out.
+And under that, a man in West Point won the hot dog contest.
+He ate sixty. He held up his trophy. And then he passed away.
+I laughed. Then I felt bad. Then I read it again.
+That was the saddest thing in the county that day.
+What a good day.
+
+@knox_papers_03
+#: category=knox arc=papers step=3 days=17- once=yes
+Number nine hundred and eight. July fourth.
+An Army truck tipped over, up by March Ridge. Hazardous waste.
+A colonel says there's no danger to the public.
+He also says what was in it is a secret.
+I've tried holding both of those at the same time. You need three hands.
+Anyway, below that, it says our speedway might get a big international race.
+In nineteen ninety-six. We were all very excited.
+
+@knox_papers_04
+#: category=knox arc=papers step=4 days=21- once=yes
+Number nine hundred and nine. July fifth.
+The headline says it was the best Independence Day ever. Thousands of people, shoulder to shoulder.
+There's the smell by the river. And the sheriff says, please keep your dogs in, they've been biting.
+And then there's a little line at the top. Unusual illness in Muldraugh. See page six.
+Page six.
+
+@knox_papers_05
+#: category=knox arc=papers step=5 days=25- once=yes
+Number nine hundred and ten. July sixth. There isn't a nine hundred and eleven.
+I put them all up on the wall, with string.
+The phones. The truck. The river. The dogs. The secret sauce.
+And every one of them works. That's the trouble.
+In a good crossword, only one answer fits.
+So I took the string down.
+I left the hot dog man up.
+
+# ---- The machine on the emergency band (it is on the player's own dial)
+@knox_robot_01
+#: category=knox arc=robot step=1 days=12- once=yes
+There's another voice on the dial. It isn't a person.
+It calls itself the Automated Broadcast System.
+It does the temperature, and the wind, and whether it'll rain tomorrow.
+And it's right. Every time.
+Our weather department is a window, and the window has filed a complaint.
+Go up and down the dial until you find it, and write down where it is.
+
+@knox_robot_02
+#: category=knox arc=robot step=2 days=16- once=yes
+Here's a useful one. That machine on the emergency band watches more than the weather.
+If you hear it say air activity, that's a helicopter.
+That's your warning. Get indoors, get quiet, and let it go over.
+It also keeps track of the power grid.
+If it ever says fluctuations, go fill everything you own with water.
+It won't sound worried. It doesn't know how. So I'll do that part.
+
+@knox_robot_03
+#: category=knox arc=robot step=3 days=23- once=yes
+The weather machine had a person in it last night.
+Right between the wind and the humidity, a man said, who's sending these out?
+He said, I mean, we got the orders, but. And then it was partly cloudy.
+Another night, somebody said, they need more data.
+And once, two words I didn't know. Operation Artemis.
+I don't know what that is. I don't think he did either.
+
+@knox_robot_04
+#: category=knox arc=robot step=4 days=37- once=yes
+I've been thinking about the man inside the weather machine.
+He's up all night. He's alone with the equipment.
+He says things into a microphone, and he doesn't know who hears it.
+So, hello. From one overnight man to another.
+I heard you. Somebody heard you.
+Tomorrow looks clear.
+
+# ---- The numbers
+@knox_numbers_01
+#: category=knox arc=numbers step=1 days=14- once=yes
+The numbers man is back, way down low on the dial.
+He's so calm. He reads the same ones, over and over, and he never once stumbles.
+I'd kill for that diction.
+I've got a pencil, and I've got a lot of evenings.
+I'm going to write them down.
+
+@knox_numbers_02
+#: category=knox arc=numbers step=2 days=20- once=yes
+Update on the numbers. I've got them all now.
+It's two groups. He takes a little breath in the middle.
+I tried turning them into letters. I got the word "gym".
+I tried them as a phone number, and then I remembered about phones.
+One of the groups starts with the word negative.
+Who puts a negative in a code?
+
+@knox_numbers_03
+#: category=knox arc=numbers step=3 days=28- once=yes
+It's not a code. I woke up and I knew.
+There's a county map on our wall, the good kind, with the little numbers down the side.
+It's a place. He's just been reading out a place.
+I put my finger on it, and it wasn't very far.
+Then I took my finger off.
+If you grew up here, you know what's out that way. Fences. And men who don't answer questions.
+I'm not going to say it on the air.
+I erased the pencil mark. He's still reading.
+
+# ---- The other Hal
+@knox_nashville_01
+#: category=knox arc=nashville step=1 days=18- once=yes
+I have to tell you about last night.
+I was on the shortwave, late, and a man came on, and he said, this is Hal.
+I knocked over my coffee. I said it out loud. Hal?
+It wasn't him.
+It's a different Hal. He's in Nashville, on an air base, right by the airport.
+He's got a nice voice. It's not our voice.
+I sat there a while anyway, and let him be Hal.
+
+@knox_nashville_02
+#: category=knox arc=nashville step=2 days=22- once=yes
+Nashville Hal comes on every night at the same time.
+He's got beds, and food, and a good strong fence. And a crowd outside it.
+He says, come to us. He says, you can trust us, but we won't trust you. Not for a while.
+I liked that.
+That's what an honest man sounds like, when he's scared.
+
+@knox_nashville_03
+#: category=knox arc=nashville step=3 days=26- once=yes
+I keep trying to raise Nashville Hal. I can hear him, and he can't hear me.
+Last night he said four people made it in.
+Four. He was so proud.
+He said it the way I'd say it, if four of you knocked on my door.
+I said congratulations. I said it to a wall, but I said it.
+
+@knox_nashville_04
+#: category=knox arc=nashville step=4 days=30- once=yes
+Nashville took a vote. They're filling up, so they're going to raise the drawbridge.
+He said it's still a democracy over there. He said, if you want in, come now.
+A couple of you asked, in the coffee can, if I'm going.
+No. I've got a board to run, and a cat who thinks he runs it.
+But if you went, I hope you're one of the four.
+I'll be listening for you.
+
+@knox_nashville_05
+#: category=knox arc=nashville step=5 days=35- once=yes
+Nashville Hal didn't come on. I gave it three nights.
+Then there was a voice. Same place, same time. But it's not Hal.
+It's a fella named Zach.
+He says the people who were there got overrun. He says they're gone now.
+He says there's plenty of food. He says they need fresh blood.
+He said it really friendly.
+I turned him off. I just didn't like having him in the room.
+
+@knox_nashville_06
+#: category=knox arc=nashville step=6 days=41- once=yes
+I've read you every note anybody ever left in that can. I never took one down.
+I'm taking this one down.
+Hal had food, and he said he didn't trust you.
+Zach has food, and he says, leave your guns at home.
+Same beds. Same fence. And he never says where the food came from.
+I can't prove anything. I'm a guy with a radio.
+But don't go to Nashville. Please.
+And if you were one of the four, I'm so sorry.
+
+# ---- Around Irvington and Knox County: ordinary talk, weighted up so it turns up
+@lore_k_speedway_01
+#: category=lore days=3- weight=4
+People think Irvington is a sleepy little town.
+Fifty-one weeks a year, they're right. The other week, we had the speedway.
+The big race was set for July seventh. A famous driver was coming to hand out the crown.
+The Army closed the roads on the sixth.
+So nobody won. The trophy's still in there.
+I think about that. A whole shiny trophy, and nobody's name on it.
+
+@roof_k_speedway_01
+#: category=roof_report tod=morning,day days=3- weight=4
+Roof report.
+If the haze is thin, I can just see the top of the grandstand, out at the speedway.
+There are people in it.
+They're all standing at the rail, looking at the track.
+Nothing's coming. Nothing's been coming for a while.
+I'd like to think they had tickets.
+
+@lore_k_wizard_01
+#: category=lore days=3- weight=4
+There's a comic shop here in town, the Wizard's Keep. I grew up in there.
+There's a table in the back where we played, every Saturday, with the funny dice.
+Four of us. Same table, same chairs, same argument about the rules.
+Our last game stopped right in the middle. There was a door, and we hadn't opened it.
+I still have my character sheet.
+If any of you three are out there, it's your turn.
+
+@lore_k_nancy_01
+#: category=lore days=3- weight=4
+There was a lady in the paper, over in Ekron. Nancy Hume. A hundred and three years old.
+They asked for her secret. She said bourbon with your supper, bed before ten, and never get involved with men.
+She said, I outlived all my friends. Then she said, but I outlived all my enemies, too.
+I'm not worried about Nancy.
+I'm worried about whoever's at Nancy's door.
+
+@lore_k_tornado_01
+#: category=lore days=3- weight=4
+A tornado went through Brandenburg in April. Took the roofs off half the streets.
+All summer, the governor kept saying the money was on the way.
+They still had plywood up in July.
+I used to think that was the worst thing that could happen to a town.
+Now I think those folks had a head start.
+They already knew how to board up a window, and they already knew nobody was coming.
+
+@lore_k_election_01
+#: category=lore days=3- weight=4
+There are still yard signs up, for governor. Fairweather and Mahoney.
+They called each other liars all spring. It was about what's buried out in the fields, mostly.
+One said it was poison, and one said it was fine.
+Election day's in the fall.
+I'd like to announce that I'm running. My platform is batteries.
+So far I'm ahead.
+
+@banter_k_spiffo_01
+#: category=banter days=3- weight=8
+I can't stop thinking about that raccoon.
+Spiffo. The hamburger one. He's on every sign, on every road, in a little bow tie.
+He's still smiling. That's what gets me. He's going to be smiling in ten years.
+Some day somebody's going to dig all this up, and they'll find him everywhere.
+And they'll think he was our king.
+
+@ham_k_twiggy_01
+#: category=ham days=3- weight=4
+A ham told me Twiggy's is still standing, down in West Point. The bar.
+Doors shut, sign out front, not a window broken.
+Nobody's had the heart to go in and drink it. Or nobody's come back out.
+Twiggy himself was out of town when they closed the road. I heard him complain about it on the talk station.
+He couldn't get home to his own bar.
+Luckiest man in Knox County, and he was furious.

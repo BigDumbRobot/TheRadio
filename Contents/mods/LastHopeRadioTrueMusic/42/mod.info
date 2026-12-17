@@ -1,0 +1,7 @@
+name=Last Hope Radio: True Music
+id=LastHopeRadioTrueMusic
+author=lilBubby
+description=Last Hope Radio plays the songs of your True Music packs, and Milo and Hal tell the story of Knox County. Needs Last Hope Radio, True Music Radio and at least one True Music song pack. Other mods can add songs too. Contains no music or recordings.
+require=\LastHopeRadio,\TrueMusicRadio42
+versionMin=42.20
+modversion=0.1.0
