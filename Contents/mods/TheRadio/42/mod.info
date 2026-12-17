@@ -1,0 +1,8 @@
+name=The Radio
+id=TheRadio
+author=lilBubby
+poster=poster.png
+description=Last Hope Radio plays the songs of your True Music packs, with its own DJs louder next to the music. Other mods can add songs and their own DJs. Needs Last Hope Radio, True Music Radio and at least one True Music song pack. Contains no music or recordings.
+require=\LastHopeRadio,\TrueMusicRadio42
+versionMin=42.20
+modversion=0.1.0

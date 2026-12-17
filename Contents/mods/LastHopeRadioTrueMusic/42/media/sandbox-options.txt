@@ -1,7 +1,0 @@
-VERSION = 1,
-
-option LastHopeRadio.DjVolume
-{
-    type = integer, min = 100, max = 400, default = 250, page = LastHopeRadio,
-    translation = LastHopeRadio_DjVolume,
-}

@@ -1,0 +1,7 @@
+VERSION = 1,
+
+option TheRadio.DjVolume
+{
+    type = integer, min = 100, max = 400, default = 250, page = TheRadio,
+    translation = TheRadio_DjVolume,
+}

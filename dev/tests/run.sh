@@ -6,7 +6,7 @@ BASE="${1:-$HOME/Library/Application Support/Steam/steamapps/workshop/content/10
 [ -d "$BASE/42" ] || { echo "Last Hope Radio not found: $BASE" >&2; exit 2; }
 WORK="${WORK:-$(mktemp -d)}"
 ln -sfn "$BASE" "$WORK/base"
-ln -sfn "$HERE/../../Contents/mods/LastHopeRadioTrueMusic" "$WORK/addon"
+ln -sfn "$HERE/../../Contents/mods/TheRadio" "$WORK/addon"
 enc=(-c:a vorbis -strict -2)
 for s in "a 31.5 44100" "b 200.25 48000"; do
     set -- $s

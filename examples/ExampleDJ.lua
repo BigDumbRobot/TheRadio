@@ -1,9 +1,9 @@
 -- An example DJ. Copy it to your mod's media/lua/shared folder, rename it and make it yours.
--- Every field is explained in LastHopeRadioTrueMusic/DJs.lua.
-if getActivatedMods():contains("\\LastHopeRadioTrueMusic") then
-    require "LastHopeRadioTrueMusic/DJs"
+-- Every field is explained in TheRadio/DJs.lua.
+if getActivatedMods():contains("\\TheRadio") then
+    require "TheRadio/DJs"
 
-    LastHopeDJ.add({
+    TheRadioDJ.add({
         id = "roxy",
         name = "Roxy Vance",
         location = "the Rusty Rifle in Muldraugh",
